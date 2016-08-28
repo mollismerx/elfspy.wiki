@@ -1,2 +1,2 @@
 # Introduction
-ELF spy is a library for writing tests using [fakes and spies](http://xunitpatterns.com/Test%20Double.html) in C++.
+ELF spy is a library for writing tests using [fakes and spies](http://xunitpatterns.com/Test%20Double.html) in C++. It uses the [ELF](https://refspecs.linuxfoundation.org/elf/elf.pdf) information found in the executable and its shared libraries to replace function entries in the procedure link table at runtime, so that these are redirected to other functions (fakes), but at the same time allowing to forward(spy) to the original function.
