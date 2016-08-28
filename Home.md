@@ -16,8 +16,7 @@ int add(int a, int b) {
 ```
 ELFspy can be used to provide data for some assertions about the executing of f(). In the following the number of times add() is invoked, which arguments were passed to it for each invocation and where it was called from is recorded by the spies set up before f() is invoked 
 ```C++
-int main(int argc, char** argv)
-{
+int main(int argc, char** argv) {
   // initialise
   spy::GOTEntry::initialise(argc, argv);
   // add some spies about things that happen in f()
