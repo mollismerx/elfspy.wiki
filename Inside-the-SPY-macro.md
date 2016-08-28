@@ -9,3 +9,54 @@ the SPY macro side steps all this verbosity and very simply only requires the ad
 ```C++
 #define SPY(F) decltype(spy::impl::create(F))::Instance<F>()
 ```
+The F argument is used twice. First it is passed to an overloaded function create from which the return type of the expression is captured with decltype. This is the type of the outer template. The Instance template nested in the outer template again takes F as a template class argument. Since its outer parent template class has captured the return type and argument types of the function signature, the inner Instance template can make use of this. Using a class method as example this is shown here
+Function is an outer template class returned from the overloaded version of create() that accepts function pointers
+```C++
+namespace spy { namespace impl {
+template <typename R, typename... Args>
+struct Function {
+  // use CRTP as Hook uses static members
+  template <R (*FUNC)(Args...)>
+  struct Instance : public Hook<Instance<FUNC>, R, Args...> {
+    Instance() : Hook<Instance<FUNC>, R, Args...>(FUNC) { }
+  };
+};
+```
+Method is an outer template class returned from the overloaded version of create() that accepts member function pointers
+```C++
+namespace spy { namespace impl {
+template <typename R, typename T, typename... Args>
+struct Method {
+  template <R (T::*METHOD)(Args...)>
+  struct Instance : public Hook<Instance<METHOD>, R, T, Args...> {
+    Instance() : Hook<Instance<METHOD>, R, T, Args...>(METHOD) { }
+  };
+};
+The overloaded create method returns a different type for each function signature type
+```C++
+namespace spy { namespace impl {
+template <typename R, typename... Args>
+auto create(R (*)(Args...)) -> Function<R, Args...>;
+template <typename R, typename T, typename... Args>
+auto create(R (T::*)(Args...)) -> Method<R, T, Args...>;
+template <typename R, typename T, typename... Args>
+auto create(R (T::*)(Args...) const) -> ConstMethod<R, T, Args...>;
+template <typename R, typename T, typename... Args>
+auto create(R (T::*)(Args...) volatile) -> VolatileMethod<R, T, Args...>;
+template <typename R, typename T, typename... Args>
+auto create(R (T::*)(Args...) const volatile) -> ConstVolatileMethod<R, T, Args...>;
+```
+An example class
+```C++
+class MyClass {
+public:
+  void method();
+};
+```
+The spy macro definition again and its use.
+```C++
+#define SPY(F) decltype(spy::impl::create(F))::Instance<F>()
+SPY(&MyClass::method);
+```
+Here F will be accepted by the second create() overload and decltype will capture Method<void, MyClass>. The type instantiated from SPY will then be Method<void, MyClass>::Instance<&MyClass::method>().
+All instances created with the SPY macro derive from the spy::Hook class which is responsible for managing the replacement  of the global offset entry for the function. When the instance created from SPY is destroyed, the global offset table entry is restored.
