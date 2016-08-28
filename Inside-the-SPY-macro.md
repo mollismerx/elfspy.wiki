@@ -33,6 +33,7 @@ struct Method {
     Instance() : Hook<Instance<METHOD>, R, T, Args...>(METHOD) { }
   };
 };
+```
 The overloaded create method returns a different type for each function signature type
 ```C++
 namespace spy { namespace impl {
