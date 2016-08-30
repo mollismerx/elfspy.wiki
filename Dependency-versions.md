@@ -1,5 +1,9 @@
 These are the version numbers that ELF spy has been verified to work with. Hopefully it will grow with time.
+
 glibc 2.23
+
 g++ 5.4.0
+
 make 4.1
-ubuntu 
+
+Ubuntu 16.04.1 LTS
