@@ -7,3 +7,4 @@ The code under test needs no changes and is unaware of the additional calls that
 
 To see how ELFspy can be used see this small [[example|Example]] 
 
+ELFspy is under development, and information for the implementation is being pieced together from various references from the net. If you know anything of relevance to make ELFspy better aligned to ELF standard, glibc implementation or otherwise see something that should be better, your contribution is welcome.
