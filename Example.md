@@ -17,7 +17,7 @@ int add(int a, int b) {
   return a + b;
 }
 ```
-and their declarations in a "f.h" file, ELFspy can be used to provide data for some assertions about the execution of f(). In the following test program, the number of times add() is invoked, which arguments were passed to it for each invocation and where it was called from is recorded by the spies set up before f() is invoked 
+ELFspy can be used to provide data for some assertions about the execution of f(). In the following test program, the number of times add() is invoked, which arguments were passed to it for each invocation and what it returns is recorded by the spies set up before f() is invoked 
 ```C++
 #include "f.h"
 int main(int argc, char** argv) {
