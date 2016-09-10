@@ -1,10 +1,10 @@
-Given the following functions declared in a header
-f.h```C++
+Given the following functions declared in a header f.h
+```C++
 int f();
 int add(int a, int b);
 ```
-and defined in a source file in a shared object library:
-f.cpp```C++
+and defined in a source file f.cpp in a shared object library:
+```C++
 int f() {
   int rv = 0;
   rv += add(1, 2);
