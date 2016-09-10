@@ -25,10 +25,10 @@ int main(int argc, char** argv) {
   spy::initialise(argc, argv);
   // add some spies about things that happen in f()
   auto add_spy = SPY(&add);
-  auto add_arg0 = spy::arg_thunk<0>(add_spy); // capture first argument passed to add()
-  auto add_arg1 = spy::arg_thunk<1>(add_spy); // capture second argument passed to add()
-  auto add_call = spy::call_thunk(add_spy);   // capture number of times add() is called
-  auto add_result = spy::result(add_spy);     // capture return value from add()
+  auto add_arg0 = spy::arg<0>(add_spy);   // capture first argument passed to add()
+  auto add_arg1 = spy::arg<1>(add_spy);   // capture second argument passed to add()
+  auto add_call = spy::call(add_spy);     // capture number of times add() is called
+  auto add_result = spy::result(add_spy); // capture return value from add()
   int rv = f(); // invoke f()
   // test assertions
   assert(rv == 10);
