@@ -17,7 +17,7 @@ and their declarations in a "f.h" file, ELFspy can be used to provide data for s
 #include "f.h"
 int main(int argc, char** argv) {
   // initialise
-  spy::GOTEntry::initialise(argc, argv);
+  spy::initialise(argc, argv);
   // add some spies about things that happen in f()
   auto add_spy = SPY(&add);
   auto add_arg0 = spy::arg_thunk<0>(add_spy); // capture first argument passed to add()
