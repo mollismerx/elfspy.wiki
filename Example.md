@@ -21,7 +21,6 @@ int main(int argc, char** argv) {
   auto add_arg0 = spy::arg_thunk<0>(add_spy);
   auto add_arg1 = spy::arg_thunk<1>(add_spy);
   auto add_call = spy::call_thunk(add_spy);
-  auto add_stack = spy:stack_thunk(add_spy);
   f(); // invoke f()
   // test assertions
   assert(add_call->count() == 2);
@@ -29,11 +28,6 @@ int main(int argc, char** argv) {
   assert(add_arg1->value(0) == 2);
   assert(add_arg0->value(1) == 3);
   assert(add_arg1->value(1) == 4);
-  auto f_spy = SPY(&f);
-  assert(add_stack->value().contains(f_spy);
-  for (spy::StackFrame frame : add_stack->value()) {
-    std::cout << frame.name() << std::endl;
-  }
   return 0;
 }
 ```
