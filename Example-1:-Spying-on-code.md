@@ -42,3 +42,4 @@ int main(int argc, char** argv) {
   return 0;
 }
 ```
+Spying can be used when you want to assert if a function is called correctly, a certain number of times and verifying the result in a context.
