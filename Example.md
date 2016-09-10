@@ -1,8 +1,10 @@
 Given the following functions defined in a source file in a shared object library:
 ```C++
-void f() {
-  add(1, 2);
-  add(3, 4);
+int f() {
+  int rv = 0;
+  rv += add(1, 2);
+  rv += add(3, 4);
+  return rv;
 }
 
 int add(int a, int b) {
@@ -22,8 +24,9 @@ int main(int argc, char** argv) {
   auto add_arg1 = spy::arg_thunk<1>(add_spy); // capture second argument passed to add()
   auto add_call = spy::call_thunk(add_spy);   // capture number of times add() is called
   auto add_result = spy::result(add_spy);     // capture return value from add()
-  f(); // invoke f()
+  int rv = f(); // invoke f()
   // test assertions
+  assert(rv == 10);
   assert(add_call->count() == 2);    // verify add is called twice
   assert(add_arg0->value(0) == 1);   // verify first argument of first call
   assert(add_arg1->value(0) == 2);   // verify second argument of first call
