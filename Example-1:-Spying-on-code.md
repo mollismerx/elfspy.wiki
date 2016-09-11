@@ -42,3 +42,5 @@ int main(int argc, char** argv) {
 }
 ```
 Spying can be used when you want to assert if a function is called correctly, a certain number of times and verifying the result in a context.
+
+Next [[example|Example 2: Faking a function]]
