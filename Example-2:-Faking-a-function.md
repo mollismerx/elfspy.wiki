@@ -22,7 +22,7 @@ This example shows how sub() can be used to replace add() inside of f().
 ```C++
 {
   auto add_spy = SPY(&add);
-  auto add_patch = spy::patch(add_spy, &sub);
+  auto add_fake = spy::fake(add_spy, &sub);
   int rv = f();
   assert(rv == -2);
 }
@@ -35,7 +35,7 @@ An alternative is to do the same with a lambda. Since lambdas have captures, thi
 ```C++
 auto add_spy = SPY(&add);
 auto lambda = [](int a, int b) { return a - b; };
-auto add_patch = spy::patch(add_spy, lambda);
+auto add_fake = spy::fake(add_spy, lambda);
 int rv = f();
 assert(rv == -2);
 ```
