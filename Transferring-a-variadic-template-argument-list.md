@@ -28,7 +28,7 @@ Now another template class can use the inner Export to instantiate itself with t
 ```C++
 template <typename... ArgTypes> class SomeTemplate;
 using Instance = Hook<int, double, std::string>;
-using SomeTemplateInstance = Instance::Export<SomeTemplate>
+using SomeTemplateInstance = Instance::template Export<SomeTemplate>
 // SomeTemplateInstance is the same as SomeTemplate<int, double, std::string>
 ```
 
