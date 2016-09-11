@@ -12,3 +12,23 @@ public:
 had to be found if a different template class with a variadic argument list is to be instantiated with the same argument list as a given Hook instance.
 
 The following does the trick
+```C++
+template <typename... ArgTypes>
+class Hook
+{
+public:
+  template <template <typename ...> class Other>
+  struct Export
+  {
+    using Type = Other<ArgTypes...>;
+  }
+}
+```
+Now another template class can use the inner Export to instantiate itself with the same variadic template argument list as Hook
+```C++
+template <typename... ArgTypes> class SomeTemplate;
+using Instance = Hook<int, double, std::string>;
+using SomeTemplateInstance = Instance::Export<SomeTemplate>
+// SomeTemplateInstance is the same as SomeTemplate<int, double, std::string>
+```
+
