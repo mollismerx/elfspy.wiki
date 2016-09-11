@@ -31,4 +31,16 @@ using Instance = Hook<int, double, std::string>;
 using SomeTemplateInstance = Instance::template Export<SomeTemplate>
 assert(std::is_same<SomeTemplateInstance, SomeTemplate<int, double, std::string>>::value);
 ```
-
+If the other template class has template arguments preceding it's variadic template argument list, then the inner Export class can be modified (to handle all such cases) and used as follows
+```C++
+template <template <typename...> class Other, typename... Extra>
+struct Export
+{
+  using Type = Other<Extra..., ArgTypes...>;
+};
+template <typename A, typename B, typename C, typename... ArgTypes> class SomeTemplate;
+using Instance = Hook<int, double, std::string>;
+using SomeTemplateInstance = Instance::template Export<SomeTemplate, X, Y, Z>
+assert(std::is_same<SomeTemplateInstance, SomeTemplate<X, Y, Z, int, double, std::string>>::value);
+```
+ 
