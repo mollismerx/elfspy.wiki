@@ -28,7 +28,7 @@ Now another template class can use the inner Export to instantiate itself with t
 ```C++
 template <typename... ArgTypes> class SomeTemplate;
 using Instance = Hook<int, double, std::string>;
-using SomeTemplateInstance = Instance::template Export<SomeTemplate>
+using SomeTemplateInstance = typename Instance::template Export<SomeTemplate>::Type;
 assert(std::is_same<SomeTemplateInstance, SomeTemplate<int, double, std::string>>::value);
 ```
 If the other template class has template arguments preceding it's variadic template argument list, then the inner Export class can be modified (to handle all such cases) and used as follows
@@ -40,7 +40,7 @@ struct Export
 };
 template <typename A, typename B, typename C, typename... ArgTypes> class SomeTemplate;
 using Instance = Hook<int, double, std::string>;
-using SomeTemplateInstance = Instance::template Export<SomeTemplate, X, Y, Z>
+using SomeTemplateInstance = typename Instance::template Export<SomeTemplate, X, Y, Z>::Type;
 assert(std::is_same<SomeTemplateInstance, SomeTemplate<X, Y, Z, int, double, std::string>>::value);
 ```
  
