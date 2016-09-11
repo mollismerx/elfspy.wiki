@@ -17,7 +17,7 @@ template <typename... ArgTypes>
 class Hook
 {
 public:
-  template <template <typename ...> class Other>
+  template <template <typename...> class Other>
   struct Export
   {
     using Type = Other<ArgTypes...>;
