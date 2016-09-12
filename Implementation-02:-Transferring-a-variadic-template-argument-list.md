@@ -7,7 +7,7 @@ class Hook
 {
 public:
   using VariadicList = ArgTypes...; // not possible
-}
+};
 ```
 had to be found if a different template class with a variadic argument list is to be instantiated with the same argument list as a given Hook instance.
 
@@ -22,7 +22,7 @@ public:
   {
     using Type = Other<ArgTypes...>;
   }
-}
+};
 ```
 Now another template class can use the inner Export to instantiate itself with the same variadic template argument list as Hook
 ```C++
@@ -55,4 +55,3 @@ using Instance = Hook<int, double, std::string>;
 template <size_t N> 
 using NewTemplate = typename Instance::template ExportN<Arg>::template Type<N>;
 ```
-
