@@ -18,7 +18,7 @@ An example of this program output is
 1: 15446 nanoseconds
 2: 10581 nanoseconds
 ```
-The advantage of using ELFspy is that profiling can be done selectively, and can also be activated/deactivated during run time. (Future idea: Build a run-time profiler and a menu of the symbol table to measure production systems).
+The advantage of using ELFspy for profiling is that profiling can be done selectively, and can also be activated/deactivated during run time. (Future idea: Build a run-time profiler and a menu of the symbol table to measure production systems).
 
 Installing a fake after a profiler removes the profiler, instead the fake must be installed first.
  
