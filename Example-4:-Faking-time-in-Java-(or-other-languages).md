@@ -1,3 +1,3 @@
-To be written.
+To be written - untested idea.
 
 Basically fake time/gettimeofday/clock_gettime in a library and LD_PRELOAD it. Take start time from environment variable for instance.
