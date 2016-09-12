@@ -20,5 +20,7 @@ An example of this program output is
 ```
 The advantage of using ELFspy for profiling is that profiling can be done selectively, and can also be activated/deactivated during run time. (Future idea: Build a run-time profiler and a menu of the symbol table to measure production systems).
 
+The ELFspy profiler uses clock_gettime(CLOCK_REALTIME) to measure time. ELFspy is open to alternative implementations (e.g. using clock ticks), which can be added without needing to modify ELFspy.
+
 Installing a fake after a profiler removes the profiler, instead the fake must be installed first.
  
