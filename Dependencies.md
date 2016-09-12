@@ -1,3 +1,4 @@
+# Compilation flags
 ELF spy has been tested using the following compilation flags
 ```
 -g -fPIC -O0
@@ -14,6 +15,7 @@ Removes the ".rela.plt" section from the library.so file.
 ```
 Needs to be investigated, changes the disassembly in gdb which might effect calling through the global offset table (?)
 
+# Tools, libraries and OS
 These are the version numbers that ELF spy has been verified to work with. Hopefully it will grow with time.
 
 glibc 2.23
