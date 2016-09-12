@@ -20,7 +20,6 @@ ELFspy can be used to provide data for some assertions about the execution of co
 ```C++
 #include "f.h"
 int main(int argc, char** argv) {
-  // initialise
   spy::initialise(argc, argv);
   // add some spies about things that happen in f()
   auto add_spy = SPY(&add);
