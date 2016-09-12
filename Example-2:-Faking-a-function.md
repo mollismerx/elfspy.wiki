@@ -29,7 +29,7 @@ This example shows how sub() can be used to replace add() inside of f().
 int rv = f();
 assert(rv == 10);
 ```
-Each call to add() actually calls sub() in the first invocation of f() yielding 1 - 2 + 3 - 4 = -2. When the add_spy instance goes out of scope it's destructor restores the original function, so the second invocation of f() yield 1 + 2 + 3 + 4 = 10.
+Each call to add() actually calls sub() in the first invocation of f() yielding 1 - 2 + 3 - 4 = -2. When the add_fake instance goes out of scope it's destructor restores the original function, so the second invocation of f() yields 1 + 2 + 3 + 4 = 10.
 
 An alternative is to do the same with a lambda. Since lambdas have captures, this enables function specific state to be maintained in the closure between invocations of the function.
 ```C++
