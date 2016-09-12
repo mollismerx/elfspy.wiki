@@ -39,4 +39,11 @@ int main(int argc, char** argv)
   return 0;
 }
 ```
+Depending on locale, the program will print
+```
+Fri Dec 31 23:59:58 1999
+
+Sat Jan  1 00:00:02 2000
+
+```
 Replacing system calls with fake implementations is a useful way of testing how a program behaves when being returned "rare values" e.g. errors, or times with significant meaning. Automating tests to do this can be a lot easier than staying in the office until midnight or unplugging network cables.
