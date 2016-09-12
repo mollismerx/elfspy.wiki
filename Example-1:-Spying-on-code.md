@@ -1,9 +1,9 @@
-Given the following functions declared in a header f.h
+Given the following functions declared in a header demo.h
 ```C++
 int f();
 int add(int a, int b);
 ```
-and defined in a source file f.cpp in a shared object library:
+and defined in a source file demo.cpp in a shared object library:
 ```C++
 int f() {
   int rv = 0;
@@ -18,7 +18,8 @@ int add(int a, int b) {
 ```
 ELFspy can be used to provide data for some assertions about the execution of code, in this case f(), without modifying (or even recompiling) the code at all. In the following test program, the number of times add() is invoked, which arguments were passed to it for each invocation and what it returns is recorded by the spies set up before f() is invoked 
 ```C++
-#include "f.h"
+#include "demo.h"
+
 int main(int argc, char** argv) {
   spy::initialise(argc, argv);
   // add some spies about things that happen in f()
