@@ -25,3 +25,8 @@ g++ 5.4.0
 make 4.1
 
 Ubuntu 16.04.1 LTS
+
+### Portability
+ELFspy is dependent on the [dl_iterate_phdr](https://www.gnu.org/software/gnulib/manual/html_node/dl_005fiterate_005fphdr.html) call in glibc supported on Linux, but not available on a number of platforms (yet).
+
+No Windows implementation.
