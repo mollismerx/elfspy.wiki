@@ -11,7 +11,7 @@ int main(int argc, char** argv)
   time_t time_diff = 0;
   auto time_spy = SPY(&time);
   auto time_changer = [&time_diff, &time_spy](time_t* tloc) -> time_t {
-    time_t fake_time = time_spy.invoke_real(tloc) + time_diff;
+    time_t fake_time = time_spy.invoke_real(tloc) + time_diff; // call time(time_t*) in libc
     if (tloc) {
       *tloc = fake_time;
     }
