@@ -43,4 +43,16 @@ using Instance = Hook<int, double, std::string>;
 using SomeTemplateInstance = typename Instance::template Export<SomeTemplate, X, Y, Z>::Type;
 assert(std::is_same<SomeTemplateInstance, SomeTemplate<X, Y, Z, int, double, std::string>>::value);
 ```
- 
+This technique can also be used by leaving out some of the template arguments and instead of a specific template class instance, then getting a template typedef instead. This is the case to support the arg spy, and a special Export variant exists for this purpose. The general idea is shown below.
+```C++
+template <template <size_t, typename...> class Other>
+struct ExportN
+{
+  template <size_t N>
+  using Type = Other<N, ArgTypes...>;
+};
+using Instance = Hook<int, double, std::string>;
+template <size_t N> 
+using NewTemplate = typename Instance::template ExportN<Arg>::template Type<N>>;
+```
+
