@@ -53,6 +53,6 @@ struct ExportN
 };
 using Instance = Hook<int, double, std::string>;
 template <size_t N> 
-using NewTemplate = typename Instance::template ExportN<Arg>::template Type<N>>;
+using NewTemplate = typename Instance::template ExportN<Arg>::template Type<N>;
 ```
 
