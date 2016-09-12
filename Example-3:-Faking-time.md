@@ -6,7 +6,6 @@ The example below makes the program believe it is 23:59:58 on Dec 31 1999 and sl
 
 int main(int argc, char** argv)
 {
-  // initialise
   spy::initialise(argc, argv);
   time_t time_diff = 0;
   auto time_spy = SPY(&time);
