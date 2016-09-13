@@ -1,4 +1,4 @@
-Measuring the execution time of a function and perhaps storing it for later analysis is supported by ELFspy. The following example measures the duration of the functions from previous examples _add()_ in _f()_. 
+Measuring the execution time of a function and perhaps storing it for later analysis is supported by ELFspy. The following example measures the duration of the functions from previous examples _add_ in _f_. 
 ```C++
 int main(int argc, char** argv)
 {
