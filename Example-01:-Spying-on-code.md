@@ -16,7 +16,7 @@ int add(int a, int b) {
   return a + b;
 }
 ```
-ELFspy can be used to provide data for some assertions about the execution of code, in this case _f()_, without modifying (or even recompiling) the code at all. In the following test program, the number of times _add()_ is invoked, which arguments were passed to it for each invocation and what it returns is recorded by the spies set up before _f()_ is invoked 
+ELFspy can be used to provide data for some assertions about the execution of code, in this case _f_, without modifying (or even recompiling) the code at all. In the following test program, the number of times _add_ is invoked, which arguments were passed to it for each invocation and what it returns is recorded by the spies set up before _f_ is invoked 
 ```C++
 #include "demo.h"
 
@@ -43,4 +43,4 @@ int main(int argc, char** argv) {
 ```
 Spying can be used when you want to assert if a function is called correctly, a certain number of times and verifying the result in a context.
 
-Next [[example|Example 2: Faking a function]]
+Next [[example|Example 02: Faking a function]]
