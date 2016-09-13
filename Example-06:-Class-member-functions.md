@@ -1,4 +1,4 @@
-Non-static class member functions all require the presence of an instance to execute upon. By convention this is equivalent to calling a function passing the this pointer as the first argument. This is important to realise when faking a function.
+Non-static class member functions all require the presence of an instance to execute upon. By convention this is equivalent to calling a function passing the this pointer as the first argument. This is important to realise when spying on or faking a function.
 
 Given a class definition in MyClass.h
 ```C++
@@ -29,4 +29,4 @@ int main(int argc, char** argv) {
   return 0;
 }
 ```
-As Martin Fowler wrote [["friends touch each others private parts"|http://martinfowler.com/bliki/AccessModifier.html]], the first three lines do not even ask for permission. Class unit tests should be granted friend priveleges, as they are intimately connected to the logic anyhow, and usually maintained together - yet in separate files - with the class. The #defines achieve this without having to impose anything on the class.
+As Martin Fowler wrote [["friends touch each others private parts"|http://martinfowler.com/bliki/AccessModifier.html]], but the first three lines do not even wait to be given permission. Class unit tests should be granted friend priveleges, as they are intimately connected to the logic anyhow, and usually maintained together - although in separate files - with the class. The #defines achieve this without having to impose anything on the class.
