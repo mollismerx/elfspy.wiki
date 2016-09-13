@@ -8,9 +8,13 @@ http://www.airs.com/blog/archives/38
 ### ELF specification
 https://refspecs.linuxfoundation.org/elf/elf.pdf
 
-### ELF man page
+### man pages
 http://linux.die.net/man/5/elf
+http://linux.die.net/man/1/readelf
 
-###Gnu Indirect Functions
+### Gnu Indirect Functions
 http://willnewton.name/uncategorized/using-gnu-indirect-functions/
 https://gcc.gnu.org/onlinedocs/gcc/Common-Function-Attributes.html (See ifunc)
+
+### C++ ABI
+https://mentorembedded.github.io/cxx-abi/abi.html
