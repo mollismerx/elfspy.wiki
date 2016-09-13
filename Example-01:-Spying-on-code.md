@@ -16,7 +16,7 @@ int add(int a, int b) {
   return a + b;
 }
 ```
-ELFspy can be used to provide data for some assertions about the execution of code, in this case f(), without modifying (or even recompiling) the code at all. In the following test program, the number of times add() is invoked, which arguments were passed to it for each invocation and what it returns is recorded by the spies set up before f() is invoked 
+ELFspy can be used to provide data for some assertions about the execution of code, in this case _f()_, without modifying (or even recompiling) the code at all. In the following test program, the number of times _add()_ is invoked, which arguments were passed to it for each invocation and what it returns is recorded by the spies set up before _f()_ is invoked 
 ```C++
 #include "demo.h"
 
