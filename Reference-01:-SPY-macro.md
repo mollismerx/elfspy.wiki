@@ -1,6 +1,6 @@
 The _SPY_ macro provides a hook into the global offset tables(one for each library and one for the executable) where the function address is stored. Each library that uses a function from a shared object library, will contain an indirect address which it jumps via, in order to execute the function. The SPY macro changes the address to redirect the function call for its own purposes. SPY also creates a unique type for the function as a template class instance using a function pointer containing the function address. The function address is the single address of the source code and not the address of the global offset table entries (which are often more than one).
 
-To use the _SPY_ macro first ELFspy must be initialised as follows:
+To use the _SPY_ macro first ELFspy must first be initialised as follows:
 ```C++
 int main(int argc, char** argv)
 {
