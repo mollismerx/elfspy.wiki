@@ -17,4 +17,6 @@ _ZTV7MyClass
 ```
 Where the "_Z" prefix means it is mangled, "TV" that it is the virtual table, "7" is the number of letters in the class name and finally the class name.
 
+Multiple inheritance and virtual inheritance are at present untested/unsupported.
+
 Protability remains very low here.
