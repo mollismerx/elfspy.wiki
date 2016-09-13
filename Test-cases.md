@@ -4,6 +4,9 @@ There will be an entry in .rela.plt, .dynsym and .symtab. The .rela.plt is addre
 #### Test a function is NOT used in the ELF object itself
 There will be no entry in .rela.plt but in .dynsym and .symtab. There will be no GOT entry for the ELF object.
 
+#### Test a gnu indirect function
+STT_GNU_IFUNC type
+
 #### Test signatures
 - function
 - non-const method
