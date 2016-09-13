@@ -6,4 +6,4 @@ auto function_spy = SPY(&function);
 ```
 The returned variable _function_spy_ is a handle to the hook which can be used to create spies, fakes, profilers and more. At this point in time the SPY macro has already replaced the entries in the global offset tables indirecting the function call to go via its own thunk, where it can run spies before (and after) executing the real function implementation. When _function_spy_ is destroyed, the global offset table entries are restored to their original vaiues.
 
-Using auto as type for _function_spy_ saves typing a very long-winded implementation specific type, which may or may not change in the future.
+Using _auto_ as type for _function_spy_ saves typing a very long-winded implementation specific type, which may or may not change in the future. This is a common pattern for all the functions that create handles in ELFspy.
