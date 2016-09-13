@@ -1,4 +1,4 @@
-Measuring the execution time of a function and perhaps storing it for later analysis is supported by ELFspy. The following example measures the duration of the functions from previous examples add() in f(). 
+Measuring the execution time of a function and perhaps storing it for later analysis is supported by ELFspy. The following example measures the duration of the functions from previous examples _add()_ in _f()_. 
 ```C++
 int main(int argc, char** argv)
 {
@@ -20,7 +20,7 @@ An example of this program output is
 ```
 The advantage of using ELFspy for profiling is that profiling can be done selectively, and can also be activated/deactivated during run time. (Future idea: Build a run-time profiler and a menu of the symbol table to measure production systems).
 
-The ELFspy profiler uses clock_gettime(CLOCK_REALTIME) to measure time. ELFspy is open to alternative implementations (e.g. using clock ticks), which can be added without needing to modify ELFspy.
+The ELFspy profiler uses _clock_gettime(CLOCK_REALTIME)_ to measure time. ELFspy is open to alternative implementations (e.g. using clock ticks), which can be added without needing to modify ELFspy.
 
 Installing a fake after a profiler removes the profiler, instead the fake must be installed first.
  
