@@ -16,3 +16,5 @@ This is used as follows: If the least significant bit in _index\__ is zero, then
 _ZTV7MyClass
 ```
 Where the "_Z" prefix means it is mangled, "TV" that it is the virtual table, "7" is the number of letters in the class name and finally the class name.
+
+Protability remains very low here.
