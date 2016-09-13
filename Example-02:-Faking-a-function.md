@@ -29,7 +29,7 @@ This example shows how _sub_ can be used to replace _add_ inside of _f_.
 int rv = f();
 assert(rv == 10);
 ```
-Each call to _add_ actually calls _sub_ in the first invocation of _f_ yielding 1 - 2 + 3 - 4 = -2. When the add_fake instance goes out of scope it's destructor restores the original function, so the second invocation of _f_ yields 1 + 2 + 3 + 4 = 10.
+Each call to _add_ actually calls _sub_ instead in the first invocation of _f_ yielding 1 - 2 + 3 - 4 = -2. When the _add\_fake_ instance goes out of scope it's destructor restores the original function, so the second invocation of _f_ yields 1 + 2 + 3 + 4 = 10.
 
 An alternative is to do the same with a lambda. Since lambdas have captures, this enables function specific state to be maintained in the closure between invocations of the function.
 ```C++
