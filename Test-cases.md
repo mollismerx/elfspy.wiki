@@ -5,28 +5,27 @@ There will be an entry in .rela.plt, .dynsym and .symtab. The .rela.plt is addre
 There will be no entry in .rela.plt but in .dynsym and .symtab. There will be no GOT entry for the ELF object.
 
 #### Test signatures
-function
-non-const method
-const method
-volatile method
-const volatile method
-method & (non-move method)
-method && (move method)
+- function
+- non-const method
+- const method
+- volatile method
+- const volatile method
+- method & (non-move method)
+- method && (move method)
 
 #### Test virtual/non virtual methods
 
 #### Test all argument types
 In particular with use of spy::arg<N>
-pass by value
-pass by reference
-pass by rvalue reference
-pass by pointer
-pass by const reference
-pass by const pointer
-pass by pointer const
-pass by const pointer const
+- pass by value
+- pass by reference
+- pass by rvalue reference
+- pass by pointer
+- pass by const reference
+- pass by const pointer
+- pass by pointer const
+- pass by const pointer const
 
 #### Test all return types
 In particular with use of spy::result
 Same types as above.
-
