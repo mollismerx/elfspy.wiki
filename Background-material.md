@@ -10,10 +10,12 @@ https://refspecs.linuxfoundation.org/elf/elf.pdf
 
 ### man pages
 http://linux.die.net/man/5/elf
+
 http://linux.die.net/man/1/readelf
 
 ### Gnu Indirect Functions
 http://willnewton.name/uncategorized/using-gnu-indirect-functions/
+
 https://gcc.gnu.org/onlinedocs/gcc/Common-Function-Attributes.html (See ifunc)
 
 ### C++ ABI
