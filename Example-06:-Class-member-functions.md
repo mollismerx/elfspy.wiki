@@ -15,17 +15,45 @@ The following example can be used
 #define protected public
 #include "MyClass.h"
 
-int main(int argc, char** argv) {
+void func(MyClass*, int n)
+{
+  std::cout << "func(" << n << ")" << std::endl;
+}
+
+int main(int argc, char** argv)
+{
+  // initialise
   spy::initialise(argc, argv);
-  // add some spies about things that happen in f()
   auto method_spy = SPY(&MyClass::method);
-  auto method_arg0 = spy::arg<0>(add_spy);   // capture the this pointer passed to method
-  auto method_arg1 = spy::arg<1>(add_spy);   // capture the int argument passed to method
-  auto method_fake = spy::patch(method_spy, [](MyClass*, int n) { std::cout << "fake" << n << std::endl; };
   MyClass my_object;
-  my_object.method(117);
-  assert(arg0->value() == &my_object);
-  assert(arg1->value() == 117);
+  {
+    auto method_this = spy::arg<0>(method_spy);
+    auto method_arg0 = spy::arg<1>(method_spy);
+    auto method_fake = spy::fake(method_spy, &func);
+#if 0
+      [](MyClass* object, int n)
+      {
+        std::cout << "fake(" << n << ")" << std::endl;
+      });
+#endif
+    my_object.method(117);
+    assert(method_this->value() == &my_object);
+    assert(method_arg0->value() == 117);
+  }
+  my_object.method(314);
+  {
+    auto method_this = spy::arg<0>(method_spy);
+    auto method_arg0 = spy::arg<1>(method_spy);
+    auto lambda = 
+      [](MyClass* object, int n)
+      {
+        std::cout << "fake(" << n << ")" << std::endl;
+      };
+    auto method_fake = spy::fake(method_spy, lambda);
+    my_object.method(256);
+    assert(method_this->value() == &my_object);
+    assert(method_arg0->value() == 256);
+  }
   return 0;
 }
 ```
