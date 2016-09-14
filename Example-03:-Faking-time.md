@@ -1,4 +1,4 @@
-Having shown how to fake a function with a lambda, this example shows how to allow time travel of software. This is done by replacing _time(time_t\*)_ with a fake which calls the original implementation of _time(time_t\*)_ and then adds an offset to the result before returning it. Similar examples can be created for _gettimeofday_ and _clock_gettime_ (unverified at present).
+Having shown how to fake a function with a lambda, this example shows how to allow time travel in software. This is done by replacing _time(time_t\*)_ with a fake which calls the original implementation of _time(time_t\*)_ and then adds an offset to the result before returning it. Similar examples can be created for _gettimeofday_ and _clock_gettime_ (unverified at present).
 
 The example below makes the program believe it is 23:59:58 on Dec 31 1999 and sleeps 4 seconds until 00:00:02 on Jan 1 2000.
 ```C++
