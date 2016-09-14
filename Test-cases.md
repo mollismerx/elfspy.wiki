@@ -34,3 +34,5 @@ In particular with use of spy::arg<N>
 #### Test all return types
 In particular with use of spy::result
 Same types as above.
+
+#### Test in 32 and 64 bit
