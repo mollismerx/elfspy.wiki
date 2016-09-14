@@ -1,4 +1,4 @@
-### Material on fakes and spies
+### Fakes and spies
 http://martinfowler.com/articles/mocksArentStubs.html
 
 http://xunitpatterns.com/Test%20Double.html
