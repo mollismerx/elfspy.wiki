@@ -36,3 +36,7 @@ In particular with use of spy::result
 Same types as above.
 
 #### Test in 32 and 64 bit
+Ensure all test cases pass with 32 and 64 bit.
+
+#### Test scalability
+Apply ELFspy to a whopping large project and fix where it sucks.
