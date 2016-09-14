@@ -9,6 +9,8 @@ auto function_call = spx::call(function_spy);
 ...
 std::cout << "Number of calls made: " << function_call->count() << std::endl;
 ```
-The return value from _spy::call_ returns a handle that can be interrogated using _count_ for the number of invocations that occur to the function _function_ during the lifetime of the object _function_call_. Use auto as type, as the real type is quite verbose. _\#include Call.h_ to use. 
+The return value from _spy::call_ returns a handle that can be interrogated using _count_ for the number of invocations that occur to the function _function_ during the lifetime of the object _function_call_. Use auto as type, as the real type is quite verbose.
+
+To to use the function _\#include Call.h_. 
 
 
