@@ -3,9 +3,6 @@ http://martinfowler.com/articles/mocksArentStubs.html
 
 http://xunitpatterns.com/Test%20Double.html
 
-### Deep knowledge about dynamic linking
-http://www.airs.com/blog/archives/38
-
 ### ELF specification
 https://refspecs.linuxfoundation.org/elf/elf.pdf
 
@@ -13,6 +10,9 @@ https://refspecs.linuxfoundation.org/elf/elf.pdf
 http://linux.die.net/man/5/elf
 
 http://linux.die.net/man/1/readelf
+
+### Deep knowledge about dynamic linking
+http://www.airs.com/blog/archives/38
 
 ### Gnu Indirect Functions
 http://willnewton.name/uncategorized/using-gnu-indirect-functions/
