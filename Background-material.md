@@ -14,7 +14,7 @@ http://linux.die.net/man/1/readelf
 ### Dynamic linking
 http://www.airs.com/blog/archives/38
 
-### Gnu Indirect Functions
+### GNU Indirect Functions
 http://willnewton.name/uncategorized/using-gnu-indirect-functions/
 
 https://gcc.gnu.org/onlinedocs/gcc/Common-Function-Attributes.html (See ifunc)
