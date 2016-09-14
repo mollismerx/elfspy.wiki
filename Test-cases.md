@@ -1,3 +1,5 @@
+These are test cases to be written. Some of them are implicitly contained in the examples, but many more need to be written. Doctors make the worst patients, teachers the worst students, and at the moment this is a library for unit testing without any unit tests. But there is a plan :-)
+
 #### Test a function is used in the ELF object itself
 There will be an entry in .rela.plt, .dynsym and .symtab. The .rela.plt is address the GOT entry for the ELF object.
 
