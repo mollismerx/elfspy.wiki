@@ -34,9 +34,9 @@ Each call to _add_ actually calls _sub_ instead in the first invocation of _f_ y
 An alternative is to do the same with a lambda. Since lambdas have captures, this enables function specific state to be maintained in the closure between invocations of the function.
 ```C++
 auto add_spy = SPY(&add);
-auto lambda = [](int a, int b) { return a - b; };
-auto add_fake = spy::fake(add_spy, lambda);
+auto multiply = [](int a, int b) { return a * b; };
+auto add_fake = spy::fake(add_spy, multiply);
 int rv = f();
-assert(rv == -2);
+assert(rv == 14);
 ```
 It is important to maintain the identical function signatures when faking a function. A likely very long compiler error occurs when this is not the case.
