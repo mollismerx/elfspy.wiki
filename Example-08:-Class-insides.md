@@ -11,7 +11,7 @@ Not all members can be accessed as public without having to write unwanted gette
 There are some warnings(reference missing) about the standard being free to reorganise the layout of the order of the different sections, but in practise I have not experienced a compiler that changes the order.
 
 ### Constructors
-Since it is not possible to take the address of a constructor, the SPY macro will not work to provide a spy or fake on the constructor. A future template <typename T> spy::constructor<T> may or may not happen. As a workaround either the members can be altered in the unit test after the constructor has run, or the constructor can be reimplemented in the executable. The linker will choose this version first and ignore the real version in the library.
+Since it is not possible to take the address of a constructor, the SPY macro will not work to provide a spy or fake on the constructor. A future template <typename T> spy::constructor<T> may or may not happen, as constructors can be found in symbol tables using a similar technique as used with virtual function tables. As a workaround either the members can be altered in the unit test after the constructor has run, or the constructor can be reimplemented in the executable. The linker will choose this version first and ignore the real version in the library.
 
 ### Destructors
 Same caveats as constructors.
