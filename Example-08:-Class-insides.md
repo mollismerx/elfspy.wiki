@@ -1,6 +1,7 @@
 ### Member values
 To check the values of the class' data members this trick
 ```C++
+#define class struct
 #define private public
 #define protected public
 #include "ClassUnderTest.h"
