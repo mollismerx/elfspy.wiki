@@ -1,6 +1,8 @@
 Using a hook returned from the _SPY_ macro, a call spy can be created. This counts the number of times a function has been invoked.
 
 ```C++
+#include "elfspy/Call.h"
+
 void function();
 auto function_spy = SPY(&function);
 auto function_call = spx::call(function_spy);
