@@ -7,7 +7,7 @@ There will be an entry in .rela.plt, .dynsym and .symtab. The .rela.plt is addre
 There will be no entry in .rela.plt but in .dynsym and .symtab. There will be no GOT entry for the ELF object.
 
 #### Test a gnu indirect function
-STT_GNU_IFUNC type
+STT_GNU_IFUNC type. _time(time_t*)_ is an example.
 
 #### Test signatures
 - function
