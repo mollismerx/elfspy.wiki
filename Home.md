@@ -1,4 +1,4 @@
-Code is data.
+**Code is data.**
 
 ELFspy is a library for linux for writing tests using [fakes and spies](http://xunitpatterns.com/Test%20Double.html) in C++. Fakes and spies work with an existing code base and allow functionality to be tested in isolation by replacing external dependencies, and by enabling assertions of the inner workings of functions without having change them. 
 
