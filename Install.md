@@ -1,0 +1,1 @@
+Download library, change to the directory and type make. Not very sophisticated at the moment.
