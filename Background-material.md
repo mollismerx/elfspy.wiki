@@ -1,5 +1,6 @@
 ### Material on fakes and spies
 http://martinfowler.com/articles/mocksArentStubs.html
+
 http://xunitpatterns.com/Test%20Double.html
 
 ### Deep knowledge about dynamic linking
