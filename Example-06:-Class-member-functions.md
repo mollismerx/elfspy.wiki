@@ -51,4 +51,4 @@ int main(int argc, char** argv)
   return 0;
 }
 ```
-As Martin Fowler wrote [["friends touch each others private parts"|http://martinfowler.com/bliki/AccessModifier.html]], but the first three lines do not even wait to be given permission. Class unit tests should be granted friend priveleges, as they are intimately connected to the logic anyhow, and usually maintained together - although in separate files - with the class. The #defines achieve this without having to impose anything on the class.
+As Martin Fowler wrote [["friends touch each others private parts"|http://martinfowler.com/bliki/AccessModifier.html]], but the first three lines do not even wait to be given permission. Class unit tests should be granted friend priveleges, as they are intimately connected to the logic, and usually maintained together - although in separate files - with the class. The #defines achieve this without having to impose anything on the class.
