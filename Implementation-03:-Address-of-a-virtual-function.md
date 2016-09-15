@@ -1,4 +1,4 @@
-There is not an official standard for how virtual functions are implemented, but the ELFspy library assumes the following struct.
+An official standard for how virtual functions are implemented does not really exist, but the ELFspy library assumes the following struct.
 ```C++
 struct VirtualFunctionPointer
 {
