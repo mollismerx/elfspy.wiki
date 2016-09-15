@@ -1,10 +1,9 @@
-## Arg
 ### Purpose
 This captures the value of a parameter passed to a function argument. The argument is captured for each invocation of the function.
 ### Include file
 Arg.h
 ### Instantiation
-_spy::arg<N>(SPY)_ to return on the stack, _spy::new_arg<N>(SPY)_ to return on the heap. Replace N with the argument number.
+Using a hook returned from the _SPY_ macro, an arg spy can be created using _spy::arg<N>(SPY)_ to return on the stack, _spy::new_arg<N>(SPY)_ to return on the heap. Replace N with the argument number.
 ### Methods
 The arg spy's methods are accessed with _operator->_.
 #### value(size_t n)
