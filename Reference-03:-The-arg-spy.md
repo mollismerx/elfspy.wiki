@@ -9,7 +9,7 @@ The arg spy's methods are accessed with _operator->_.
 #### value(size_t n)
 Returns the value of the parameter for the nth invocation. _n_ defaults to 0.
 #### begin(), end()
-Returns iterators to iterate over 
+Returns iterators to iterate over collection of captured values.
 ### Example
 ```C++
 #include "elfspy/Arg.h"
