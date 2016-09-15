@@ -1,5 +1,3 @@
-**Code is data.**
-
 ELFspy is a library for linux for writing tests using [fakes and spies](http://xunitpatterns.com/Test%20Double.html) in C++. Fakes and spies work with an existing code base and allow functionality to be tested in isolation by replacing external dependencies, and by enabling assertions of the inner workings of functions without having change them. 
 
 Mocks offer a way to unit test classes by inheriting from them and overriding their virtual functions. It is not possible to use a mocked version of a class in a test context where the instantiation is not done using a class factory, or the class instance is on the stack, or the method that is to be mocked isn't virtual. In addition, mocking by inheritance cannot be used for static member functions or ordinary functions.
@@ -14,5 +12,3 @@ The code under test needs no changes and is unaware of the additional calls that
 To see how ELFspy can be used start by reading this [[example|Example 01: Spying on code]] 
 
 ELFspy is under development, and information for the implementation is being pieced together from various references from the net. This still is a bit of a journey of learning. If you know anything of relevance to make ELFspy better aligned to ELF standard, glibc implementation, more portable or otherwise see something that should be better, your contribution is welcome.
-
-Code is data.
