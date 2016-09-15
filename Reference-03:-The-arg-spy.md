@@ -8,6 +8,8 @@ Using a hook returned from the _SPY_ macro, an arg spy can be created using _spy
 The arg spy's methods are accessed with _operator->_.
 #### value(size_t n)
 Returns the value of the parameter for the nth invocation. _n_ defaults to 0.
+#### size()
+Number of values captured.
 #### begin(), end()
 Returns iterators to iterate over collection of captured values.
 ### Example
