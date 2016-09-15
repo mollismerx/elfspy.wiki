@@ -32,6 +32,7 @@ int main(int argc, char** argv)
   assert(method_this->value() == &my_object);
   MyClass* my_derived_object = new MyDerivedClass;
   my_derived_object->virtual_method();
+  assert(method_this->size() == 1); // no new value captured
   MyClass* my_heap_object = new MyClass;
   my_heap_object->virtual_method();
   assert(method_this->value(1) == my_heap_object);
