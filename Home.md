@@ -11,4 +11,4 @@ The code under test needs no changes and is unaware of the additional calls that
 
 To see how ELFspy can be used start by reading this [[example|Example 01: Spying on code]] 
 
-ELFspy is under development, and information for the implementation is being pieced together from various references from the net. This still is a bit of a journey of learning. If you know anything of relevance to make ELFspy better aligned to ELF standard, glibc implementation, more portable or otherwise see something that should be better, your contribution is welcome.
+15/09/2016: ELFspy is very recently finished with the first version. The code will be uploaded shortly. If you know anything of relevance to make ELFspy better aligned to ELF standard, glibc implementation, more portable or otherwise see something that should be better, your contribution is welcome.
