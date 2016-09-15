@@ -1,4 +1,3 @@
-## Call
 ### Purpose
 This counts the number of times a function has been invoked.
 ### Include file
