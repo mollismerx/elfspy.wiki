@@ -1,4 +1,4 @@
-Examples so far have not dealt with overloading. Taking the address of a function requires using the _operator&_ followed by the function name. When more than one function exists with the same name, but different argument, it is ambiguous which function is meant without specifying the argument types.
+Examples so far have not dealt with overloading. Taking the address of a function requires using the _operator&_ followed by the function name. When more than one function exists with the same name, but different arguments, it is ambiguous which function is meant without specifying the argument types.
 
 Given two functions
 ```C++
