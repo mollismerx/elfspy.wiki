@@ -1,4 +1,13 @@
+## Call
+### include file
+Call.h
+### Purpose
 Using a hook returned from the _SPY_ macro, a call spy can be created. This counts the number of times a function has been invoked.
+
+### Methods
+The call spy's methods are accessed with _operator->_.
+#### count
+Returns the number of times that 
 
 ```C++
 #include "elfspy/Call.h"
@@ -6,6 +15,7 @@ Using a hook returned from the _SPY_ macro, a call spy can be created. This coun
 void function();
 auto function_spy = SPY(&function);
 auto function_call = spy::call(function_spy);
+auto function_call_on_heap = spy::new_call(function_spy);
 ...
 std::cout << "Number of calls made: " << function_call->count() << std::endl;
 ```
