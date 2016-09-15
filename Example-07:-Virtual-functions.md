@@ -1,6 +1,20 @@
 ELFspy seamlessly treats an address to a virtual function as if it was not virtual. When obtaining a hook to the function, there is no instance dictating polymorphic behaviour, and since the _SPY_ macro refers to one function only, then it is logical that it is the class that was named when the function address was taken.
 
 ```C++
+class MyClass
+{
+public:
+  virtual ~MyClass();
+  void method(int n);
+  virtual void virtual_method();
+};
+
+class MyDerivedClass : public MyClass
+{
+public:
+  virtual void virtual_method();
+};
+
 void func(MyClass*)
 {
   std::cout << "func()" << std::endl;
