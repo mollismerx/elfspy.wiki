@@ -7,7 +7,7 @@ Using a hook returned from the _SPY_ macro, a result spy can be created using _s
 ### Methods
 The arg spy's methods are accessed with _operator->_.
 #### value(size_t n)
-Returns the value of the parameter for the nth invocation. _n_ defaults to 0.
+Returns the return value for the nth invocation. _n_ defaults to 0.
 #### size()
 Number of values captured.
 #### begin(), end()
