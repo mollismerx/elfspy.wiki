@@ -30,12 +30,6 @@ int main(int argc, char** argv)
     auto method_this = spy::arg<0>(method_spy);
     auto method_arg0 = spy::arg<1>(method_spy);
     auto method_fake = spy::fake(method_spy, &func);
-#if 0
-      [](MyClass* object, int n)
-      {
-        std::cout << "fake(" << n << ")" << std::endl;
-      });
-#endif
     my_object.method(117);
     assert(method_this->value() == &my_object);
     assert(method_arg0->value() == 117);
