@@ -1,10 +1,10 @@
 ## Call
 ### Purpose
-Using a hook returned from the _SPY_ macro, a call spy can be created. This counts the number of times a function has been invoked.
+This counts the number of times a function has been invoked.
 ### Include file
 Call.h
 ### Instantiation
-_spy::call(SPY)_ to return on the stack, _spy::new_call_(SPY) to return on the heap.
+Using a hook returned from the _SPY_ macro, a call spy can be created using _spy::call(SPY)_ to return on the stack, _spy::new_call_(SPY) to return on the heap.
 ### Methods
 The call spy's methods are accessed with _operator->_.
 #### count()
