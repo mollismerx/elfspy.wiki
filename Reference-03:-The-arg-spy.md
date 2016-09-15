@@ -20,6 +20,7 @@ auto function_int_arg = spy::arg<0>(function_spy);
 auto function_double_arg = spy::arg<1>(function_spy);
 auto function_arg_on_heap = spy::new_arg<0>(function_spy);
 ...
-std::cout << "Value of first argument in first invocation: " << function_int_arg->value() << std::endl;
+std::cout << "Value of first argument in first invocation: " 
+          << function_int_arg->value() << std::endl;
 ```
 Use auto as type, as the real type is quite verbose.
