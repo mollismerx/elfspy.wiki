@@ -31,8 +31,8 @@ int main(int argc, char** argv)
     auto method_arg0 = spy::arg<1>(method_spy);
     auto method_fake = spy::fake(method_spy, &func);
     my_object.method(117);
-    assert(method_this->value() == &my_object);
-    assert(method_arg0->value() == 117);
+    assert(method_this.value() == &my_object);
+    assert(method_arg0.value() == 117);
   }
   my_object.method(314);
   {
@@ -45,8 +45,8 @@ int main(int argc, char** argv)
       };
     auto method_fake = spy::fake(method_spy, lambda);
     my_object.method(256);
-    assert(method_this->value() == &my_object);
-    assert(method_arg0->value() == 256);
+    assert(method_this.value() == &my_object);
+    assert(method_arg0.value() == 256);
   }
   return 0;
 }
