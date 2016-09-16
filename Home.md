@@ -11,4 +11,6 @@ The code under test needs no changes and is unaware of the additional calls that
 
 To see how ELFspy can be used start by reading this [[example|Example 01: Spying on code]] 
 
+For very large call graphs, the testing of the higher nodes can be difficult due to the sum of dependencies of lower nodes e.g. databases, network connections etc. Adding fakes and spies to the callees of a function allows it to be tested in isolation without the inherited dependencies.
+
 15/09/2016: ELFspy is very recently finished with the first version. The code will be uploaded shortly. If you know anything of relevance to make ELFspy better aligned to ELF standard, glibc implementation, more portable or otherwise see something that should be better, your contribution is welcome.
