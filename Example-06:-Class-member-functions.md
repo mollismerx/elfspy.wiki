@@ -22,7 +22,6 @@ void func(MyClass*, int n)
 
 int main(int argc, char** argv)
 {
-  // initialise
   spy::initialise(argc, argv);
   auto method_spy = SPY(&MyClass::method);
   MyClass my_object;
