@@ -16,7 +16,7 @@ _ZTV7MyClass
 ```
 Where the "_Z" prefix means it is mangled, "TV" that it is the virtual table, "7" is the number of letters in the class name and finally the class name.
 
-The this pointer is adjusted with _this_pointer_adjust_ before the function is called.
+The this pointer is adjusted with _this_pointer_adjust\__ before the function is called.
 
 Multiple inheritance and virtual inheritance are at present untested/unsupported.
 
