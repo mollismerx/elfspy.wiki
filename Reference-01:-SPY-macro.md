@@ -7,7 +7,13 @@ int main(int argc, char** argv)
   spy::initialise(argc, argv);
   // ...
 ```
-The SPY macro is then used as follows:
+### Include file
+SPY.h
+### Methods
+#### invoke_real(...)
+Invokes the original function being spied on. The arguments passed must correspond to the original function's signature.
+### Example
+The SPY macro is used as follows:
 ```C++
 auto function_spy = SPY(&function);
 ```
