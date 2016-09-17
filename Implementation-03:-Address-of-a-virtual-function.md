@@ -18,6 +18,6 @@ Where the "_Z" prefix means it is mangled, "TV" that it is the virtual table, "7
 
 The this pointer is adjusted with _this_pointer_adjust\__ before the function is called.
 
-Multiple inheritance and virtual inheritance are at present untested.
+Multiple inheritance is tested to work, but virtual inheritance is currently not supported.
 
 Protability remains very low here.
