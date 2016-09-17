@@ -5,7 +5,7 @@ Fakes overcome all these limitations by replacing the existing implementation wi
 
 With fakes it is possible to simulate errors that happen from operating system calls, by replacing the system call with an alternative one. With spies the original functions are called, but a spy "knows about" when, how and with which arguments it was called.
   
-ELFspy relies on code being compiled as [position independent code](https://en.wikipedia.org/wiki/Position-independent_code) and uses the [ELF](https://refspecs.linuxfoundation.org/elf/elf.pdf) information found in the executable and its shared libraries to replace function entries in the global offset table at runtime, so that these are redirected to other functions(fakes), and at the same time allowing to forward(spy) to the original function.
+ELFspy relies on code being compiled as [position independent code](https://en.wikipedia.org/wiki/Position-independent_code) and uses the Executable and Linking Format([ELF](https://refspecs.linuxfoundation.org/elf/elf.pdf)) information found in the executable and its shared libraries to replace function entries in the global offset table at runtime, so that these are redirected to other functions(fakes), and at the same time allowing to forward(spy) to the original function.
 
 The code under test needs no changes and is unaware of the additional calls that are being made in between a caller and a callee. 
 
