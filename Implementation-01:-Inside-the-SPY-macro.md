@@ -7,9 +7,9 @@ template <typename R, typename A, R (*FUNC)(A)> class Function;
 ```
 the SPY macro side steps all this verbosity and very simply only requires the address of the function, no matter its signature. This is accomplished using some overloading, variadic template arguments and nested templates in templates. The following attempts to disentable this. First the definition of the SPY macro.
 ```C++
-#define SPY(F) decltype(spy::impl::create(F))::Instance<F>()
+#define SPY(F) decltype(spy::impl::create(F))::Instance<F>(#F)
 ```
-The F argument is used twice. First it is passed to an overloaded function create from which the return type of the expression is captured with decltype. This is the type of the outer template. The Instance template nested in the outer template again takes F as a template class argument. Since its outer parent template class has captured the return type and argument types of the function signature, the inner Instance template can make use of this. Using a class method as example this is shown here.
+The F argument is used three times. First it is passed to an overloaded function create from which the return type of the expression is captured with decltype. This is the type of the outer template. The Instance template nested in the outer template again takes F as a template class argument. Since its outer parent template class has captured the return type and argument types of the function signature, the inner Instance template can make use of this. Finally F is converted to a const char* to capture its name and help with diagnostics. Using a class method as example this is shown here.
 
 Function is an outer template class returned from the overloaded version of create() that accepts function pointers
 ```C++
