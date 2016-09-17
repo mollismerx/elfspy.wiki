@@ -39,3 +39,4 @@ int main(int argc, char** argv)
   return 0;
 }
 ```
+Virtual methods and Multiple inheritance also works. Virtual inheritance is currently not supported.
