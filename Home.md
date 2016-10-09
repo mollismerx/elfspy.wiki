@@ -2,11 +2,11 @@ ELFspy is a library for linux for writing tests using [fakes and spies](http://x
 
 ELFspy works by allowing the program to change function addresses in the global offset tables of the running program, so that these are redirected to a different function created by ELFspy. This allows new functions to be interjected between the caller and the callee to spy on the arguments and return value. In addition the original function can be replaced with a simulation (fake) of the original. The code under test needs no changes and is unaware of the additional calls that are being made in between a caller and a callee.
 
-Before change
+Call graph before change
 
 ![](https://github.com/mollismerx/elfspy/blob/master/images/spy%20before.png)
 
-After change
+Call graph after change
 
 ![](https://github.com/mollismerx/elfspy/blob/master/images/spy%20after.png)
 
