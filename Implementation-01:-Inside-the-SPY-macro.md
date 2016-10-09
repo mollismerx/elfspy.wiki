@@ -57,8 +57,11 @@ public:
 ```
 The spy macro definition again and its use.
 ```C++
-#define SPY(F) decltype(spy::impl::create(F))::Instance<F>()
+#define SPY(F) decltype(spy::impl::create(F))::Instance<F>(#F)
 SPY(&MyClass::method);
 ```
-Here F will be accepted by the second create() overload and decltype will capture Method<void, MyClass>. The type instantiated from SPY will then be Method<void, MyClass>::Instance<&MyClass::method>().
+Here F will be accepted by the second create() overload and decltype will capture Method<void, MyClass>. The resulting code from SPY will then be 
+```C++
+spy::impl::Method<void, MyClass>::Instance<&MyClass::method>("&MyClass::method")
+```
 All instances created with the SPY macro derive from the spy::Hook class which is responsible for managing the replacement  of the global offset entry for the function. When the instance created from SPY is destroyed, the global offset table entry is restored.
