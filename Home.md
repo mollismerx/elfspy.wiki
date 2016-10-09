@@ -3,8 +3,11 @@ ELFspy is a library for linux for writing tests using [fakes and spies](http://x
 ELFspy works by allowing the program to change function addresses in the global offset tables of the running program, so that these are redirected to a different function created by ELFspy. This allows new functions to be interjected between the caller and the callee to spy on the arguments and return value. In addition the original function may be replaced with a simulation (fake) of the original. The code under test needs no changes and is unaware of the additional calls that are being made in between a caller and a callee.
 
 Before change
+
 ![](https://github.com/mollismerx/elfspy/blob/master/images/spy%20before.png)
+
 After change
+
 ![](https://github.com/mollismerx/elfspy/blob/master/images/spy%20after.png)
 
 This technique relies on code being compiled as [position independent code](https://en.wikipedia.org/wiki/Position-independent_code) and uses the Executable and Linking Format([ELF](https://refspecs.linuxfoundation.org/elf/elf.pdf)) information found in the executable and its shared libraries to find the global offset table entries.
