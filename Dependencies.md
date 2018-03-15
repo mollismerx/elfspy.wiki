@@ -20,7 +20,7 @@ These are the version numbers that ELF spy has been verified to work with. elfsp
 
 glibc 2.27
 
-g++ 7.3.0
+g++ 7.3.0 -std=c++14
 
 make 4.1
 
