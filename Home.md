@@ -20,3 +20,5 @@ Fakes overcome all these limitations by replacing the existing implementation wi
 With fakes it is possible to simulate errors that happen from operating system calls, by replacing the system call with an alternative one. With spies the original functions are called, but a spy "knows about" when, how and with which arguments it was called.
 
 17/09/2016: ELFspy is very recently finished with the first version. If you know anything of relevance to make ELFspy better aligned to ELF standard, glibc implementation, more portable or otherwise see something that should be better, your contribution is welcome.
+
+17/03/2018: Happy Paddy's day. New update for libc 2.27.  
