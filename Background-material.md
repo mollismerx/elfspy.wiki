@@ -3,6 +3,8 @@ http://martinfowler.com/articles/mocksArentStubs.html
 
 http://xunitpatterns.com/Test%20Double.html
 
+https://8thlight.com/blog/uncle-bob/2014/05/14/TheLittleMocker.html
+
 ### ELF specification
 https://refspecs.linuxfoundation.org/elf/elf.pdf
 
