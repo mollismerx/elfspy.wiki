@@ -29,4 +29,4 @@ Ubuntu 18.04 (nightly build)
 ### Portability
 ELFspy is dependent on the [dl_iterate_phdr](https://www.gnu.org/software/gnulib/manual/html_node/dl_005fiterate_005fphdr.html) call in glibc supported on Linux, but not available on a number of platforms (yet).
 
-No Windows implementation yet [this article](https://www.codeproject.com/Articles/1043089/HotPatching-VERY-Deep-Inside) seems to hold the keys to one.
+No Windows implementation yet, though [this article](https://www.codeproject.com/Articles/1043089/HotPatching-VERY-Deep-Inside) seems to hold the keys to one.
