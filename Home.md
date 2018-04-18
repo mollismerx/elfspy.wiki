@@ -6,9 +6,9 @@ Call graph before change
 
 ![](https://github.com/mollismerx/elfspy/blob/master/images/spy%20before.png)
 External code:
-'''
+```C++
 auto add_spy = SPY(&add)
-'''
+```
 Call graph after change(the code does not change, but the runtime execution does)
 
 ![](https://github.com/mollismerx/elfspy/blob/master/images/spy%20after.png)
