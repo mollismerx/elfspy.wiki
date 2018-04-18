@@ -5,6 +5,7 @@ ELFspy works by allowing the program to change function addresses in the global 
 Call graph before change
 
 ![](https://github.com/mollismerx/elfspy/blob/master/images/spy%20before.png)
+
 External code:
 ```C++
 auto add_spy = SPY(&add)
