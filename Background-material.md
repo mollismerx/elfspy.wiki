@@ -5,6 +5,9 @@ http://xunitpatterns.com/Test%20Double.html
 
 https://8thlight.com/blog/uncle-bob/2014/05/14/TheLittleMocker.html
 
+### Redirecting functions in shared ELF libraries
+https://www.codeproject.com/Articles/70302/Redirecting-functions-in-shared-ELF-libraries
+
 ### ELF specification
 https://refspecs.linuxfoundation.org/elf/elf.pdf
 
